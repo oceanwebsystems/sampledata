@@ -1,0 +1,26 @@
+<Project>
+  <PropertyGroup>
+    <PackageVersion>1.0.0</PackageVersion>
+    <Authors>Stuart Whiteford</Authors>
+    <Company>OceanWeb Systems</Company>
+    <Copyright>Copyright © OceanWeb Systems Limited 2026. All rights reserved.</Copyright>
+    <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+    <RepositoryType>git</RepositoryType>
+    <PackageIcon>oceanweb-artwork-orb.png</PackageIcon>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>sample-data;scotland;demographics;development;testing</PackageTags>
+    <IsPackable>true</IsPackable>
+    <Deterministic>true</Deterministic>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <DebugType>portable</DebugType>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <RepositoryUrl>https://github.com/oceanwebsystems/sampledata.git</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/oceanwebsystems/sampledata</PackageProjectUrl>
+  </PropertyGroup>
+  
+  <PropertyGroup Condition="'$(TF_BUILD)' == 'true'">
+    <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+  </PropertyGroup>
+</Project>

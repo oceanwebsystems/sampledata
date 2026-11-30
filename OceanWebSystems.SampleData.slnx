@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Build.props" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/OceanWebSystems.SampleData.Builder/OceanWebSystems.SampleData.Builder.csproj" />
+    <Project Path="src/OceanWebSystems.SampleData.Core/OceanWebSystems.SampleData.Core.csproj" />
+    <Project Path="src/OceanWebSystems.SampleData.Scotland/OceanWebSystems.SampleData.Scotland.csproj" />
+    <Project Path="src/OceanWebSystems.SampleData.Sqlite/OceanWebSystems.SampleData.Sqlite.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OceanWebSystems.SampleData.TestHarness/OceanWebSystems.SampleData.TestHarness.csproj" />
+  </Folder>
+</Solution>
