@@ -4,11 +4,14 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <Deterministic>true</Deterministic>
   </PropertyGroup>
 
   <PropertyGroup>
     <PackageId>OceanWebSystems.SampleData.Core</PackageId>
     <Description>Core models and interfaces for OceanWeb Systems sample data providers.</Description>
+    <PackageIcon>oceanweb-artwork-orb.png</PackageIcon>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
 
   <ItemGroup>
